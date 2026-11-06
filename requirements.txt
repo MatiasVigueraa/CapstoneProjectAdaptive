@@ -1,0 +1,8 @@
+pandas
+duckdb
+lxml
+splink
+lifelines
+scikit-survival
+scikit-learn
+shap
